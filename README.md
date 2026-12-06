@@ -1,2 +1,3 @@
-# product-docs
-A repo serving as a playground for git operations
+# Welcome to product-docs
+
+This is a repo created for testing purposes.
